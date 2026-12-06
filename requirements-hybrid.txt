@@ -9,7 +9,7 @@ protobuf==7.36.2
 sympy==1.14.0
 mpmath==1.3.0
 humanfriendly==10.0
-filelock==4.2.4
+filelock==4.3.0
 fsspec==2026.9.0
 pyyaml==6.0.3
 requests==2.34.2
